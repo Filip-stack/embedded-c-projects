@@ -1,0 +1,13 @@
+# Foldery środowiska i kompilacji
+.vs/
+Debug/
+default/
+
+# Ustawienia lokalne użytkownika
+*.aps
+*.aws
+
+# Wygenerowane raporty
+*.componentinfo.xml
+Cw*
+CW*
